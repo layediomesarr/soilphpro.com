@@ -471,16 +471,36 @@ async def seed_database():
     if crop_count == 0:
         # Seed crops
         crops_data = [
+            # Céréales
             {"name": "Blé", "optimal_ph_min": 6.0, "optimal_ph_max": 7.5, "category": "Céréales"},
             {"name": "Maïs", "optimal_ph_min": 5.8, "optimal_ph_max": 7.0, "category": "Céréales"},
             {"name": "Orge", "optimal_ph_min": 6.5, "optimal_ph_max": 7.5, "category": "Céréales"},
-            {"name": "Pomme de terre", "optimal_ph_min": 5.0, "optimal_ph_max": 6.0, "category": "Tubercules"},
-            {"name": "Tomate", "optimal_ph_min": 6.0, "optimal_ph_max": 6.8, "category": "Légumes"},
-            {"name": "Carotte", "optimal_ph_min": 5.5, "optimal_ph_max": 7.0, "category": "Légumes"},
-            {"name": "Laitue", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Légumes"},
+            {"name": "Mil", "optimal_ph_min": 5.5, "optimal_ph_max": 7.0, "category": "Céréales"},
+            {"name": "Sorgho", "optimal_ph_min": 5.5, "optimal_ph_max": 7.5, "category": "Céréales"},
+            
+            # Légumineuses
             {"name": "Soja", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Légumineuses"},
+            {"name": "Arachide", "optimal_ph_min": 5.5, "optimal_ph_max": 6.5, "category": "Légumineuses"},
+            
+            # Oléagineux
             {"name": "Tournesol", "optimal_ph_min": 6.0, "optimal_ph_max": 7.5, "category": "Oléagineux"},
             {"name": "Colza", "optimal_ph_min": 6.5, "optimal_ph_max": 7.5, "category": "Oléagineux"},
+            
+            # Tubercules
+            {"name": "Pomme de terre", "optimal_ph_min": 5.0, "optimal_ph_max": 6.0, "category": "Tubercules"},
+            
+            # Légumes maraîchers
+            {"name": "Tomate", "optimal_ph_min": 6.0, "optimal_ph_max": 6.8, "category": "Maraîchage"},
+            {"name": "Carotte", "optimal_ph_min": 5.5, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            {"name": "Laitue", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            {"name": "Gombo", "optimal_ph_min": 6.0, "optimal_ph_max": 7.5, "category": "Maraîchage"},
+            {"name": "Piment", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            {"name": "Oignon", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            {"name": "Concombre", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            {"name": "Chou pommé", "optimal_ph_min": 6.0, "optimal_ph_max": 7.5, "category": "Maraîchage"},
+            {"name": "Aubergine", "optimal_ph_min": 5.5, "optimal_ph_max": 7.0, "category": "Maraîchage"},
+            
+            # Fruitiers
             {"name": "Vigne", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Fruitiers"},
             {"name": "Pommier", "optimal_ph_min": 6.0, "optimal_ph_max": 7.0, "category": "Fruitiers"},
         ]
