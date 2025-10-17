@@ -51,28 +51,28 @@ const Dashboard = () => {
       testId: 'new-analysis-btn'
     },
     {
-      title: 'Amendements',
-      description: 'Consulter la bibliothèque',
+      title: 'Guide des Cultures',
+      description: 'Consulter le tableau pH',
       icon: BookOpen,
       color: '#10B981',
+      path: '/crops',
+      testId: 'crops-btn'
+    },
+    {
+      title: 'Amendements',
+      description: 'Voir la bibliothèque',
+      icon: BookOpen,
+      color: '#F59E0B',
       path: '/amendments',
       testId: 'amendments-btn'
     },
     {
-      title: 'Historique',
-      description: 'Voir les corrections',
-      icon: History,
-      color: '#F59E0B',
-      path: '/history',
-      testId: 'history-btn'
-    },
-    {
-      title: 'Personnaliser',
-      description: 'Éditer le thème',
-      icon: Palette,
+      title: 'À Propos',
+      description: 'Contact & appareils',
+      icon: AlertCircle,
       color: '#8B5CF6',
-      path: '/theme',
-      testId: 'theme-btn'
+      path: '/about',
+      testId: 'about-btn'
     }
   ];
 
