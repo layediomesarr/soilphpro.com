@@ -92,6 +92,7 @@ function App() {
             <Route path="/login" element={!user ? <Login /> : <Navigate to="/" />} />
             <Route path="/" element={user ? <Dashboard /> : <Navigate to="/login" />} />
             <Route path="/analysis" element={user ? <SoilAnalysis /> : <Navigate to="/login" />} />
+            <Route path="/crops" element={user ? <CropGuide /> : <Navigate to="/login" />} />
             <Route path="/amendments" element={user ? <AmendmentLibrary /> : <Navigate to="/login" />} />
             <Route path="/history" element={user ? <CorrectionHistory /> : <Navigate to="/login" />} />
             <Route path="/theme" element={user ? <ThemeEditor /> : <Navigate to="/login" />} />
