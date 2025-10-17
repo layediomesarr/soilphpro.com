@@ -39,6 +39,12 @@ Application web professionnelle pour agriculteurs et agronomes permettant de cal
 - Modification des couleurs primaire, secondaire et accent
 - Aperçu en temps réel
 
+### Guide des Cultures 🌱
+- **Nouveau**: Tableau des cultures maraîchères avec intervalles de pH
+- Recherche et filtrage par catégorie
+- 21 cultures avec pH optimal
+- Indicateurs de tolérance de pH
+
 ### Authentification Sécurisée
 - Système JWT (JSON Web Tokens)
 - Inscription et connexion par username/password
