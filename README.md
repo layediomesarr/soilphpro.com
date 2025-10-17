@@ -121,6 +121,37 @@ Application web professionnelle pour agriculteurs et agronomes permettant de cal
 - `GET /api/theme` - Paramètres de thème
 - `PUT /api/theme` - Mettre à jour le thème
 
+## 🔬 Appareils de Mesure
+
+### pH du Sol
+- pH-mètre de terrain (moyen)
+- pH-mètre de laboratoire (élevé)
+- Kit colorimétrique (faible)
+- Papier pH (très faible)
+
+### Texture du Sol
+- Test manuel/toucher (gratuit)
+- Méthode de la bouteille (très faible)
+- Analyse granulométrique (moyen)
+- Granulomètre laser (très élevé)
+
+### CEC
+- Méthode acétate d'ammonium (moyen)
+- Méthode chlorure de baryum (moyen)
+- Kit test rapide (faible)
+
+### Matière Organique
+- Méthode Walkley-Black (moyen)
+- Spectrophotomètre (élevé)
+- Perte au feu (faible)
+- Estimation visuelle (gratuit)
+
+### Qualité de l'Eau
+- pH-mètre eau (faible à moyen)
+- Conductimètre/EC-mètre (moyen)
+- TDS-mètre (faible)
+- Kit analyse chimique (moyen)
+
 ## 🎨 Design
 
 ### Palette de Couleurs
