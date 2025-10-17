@@ -97,6 +97,7 @@ function App() {
             <Route path="/amendments" element={user ? <AmendmentLibrary /> : <Navigate to="/login" />} />
             <Route path="/history" element={user ? <CorrectionHistory /> : <Navigate to="/login" />} />
             <Route path="/theme" element={user ? <ThemeEditor /> : <Navigate to="/login" />} />
+            <Route path="/about" element={user ? <About /> : <Navigate to="/login" />} />
           </Routes>
         </BrowserRouter>
         <Toaster position="top-right" />
