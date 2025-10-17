@@ -17,7 +17,8 @@ const Layout = ({ children }) => {
     { name: 'Guide des Cultures', path: '/crops', icon: Sprout, testId: 'nav-crops' },
     { name: 'Amendements', path: '/amendments', icon: BookOpen, testId: 'nav-amendments' },
     { name: 'Historique', path: '/history', icon: History, testId: 'nav-history' },
-    { name: 'Thème', path: '/theme', icon: Palette, testId: 'nav-theme' }
+    { name: 'Thème', path: '/theme', icon: Palette, testId: 'nav-theme' },
+    { name: 'À Propos', path: '/about', icon: Info, testId: 'nav-about' }
   ];
 
   const handleLogout = () => {
