@@ -513,6 +513,7 @@ async def seed_database():
     if amendment_count == 0:
         # Seed amendments
         amendments_data = [
+            # Amendements chimiques classiques
             {"name": "Carbonate de calcium (CaCO3)", "type": "basique", "ca_content": 40, "mg_content": 0, "reaction_speed": "moyenne", "description": "Chaux agricole standard, neutralise l'acidité"},
             {"name": "Dolomite (CaMg(CO3)2)", "type": "basique", "ca_content": 21, "mg_content": 13, "reaction_speed": "moyenne", "description": "Apporte calcium et magnésium"},
             {"name": "Chaux vive (CaO)", "type": "basique", "ca_content": 70, "mg_content": 0, "reaction_speed": "rapide", "description": "Très réactive, correction rapide"},
@@ -520,6 +521,18 @@ async def seed_database():
             {"name": "Soufre élémentaire (S)", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "lente", "description": "Acidifie progressivement le sol"},
             {"name": "Sulfate de fer (FeSO4)", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "moyenne", "description": "Acidification + apport de fer"},
             {"name": "Sulfate d'aluminium", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "rapide", "description": "Acidification rapide pour sols alcalins"},
+            
+            # Amendements bio et agroécologiques (accessibles aux petits paysans)
+            {"name": "Cendres de bois", "type": "basique", "ca_content": 25, "mg_content": 5, "reaction_speed": "rapide", "description": "Bio - Sous-produit gratuit, riche en potasse et calcium. Idéal petits paysans"},
+            {"name": "Coquilles d'œufs broyées", "type": "basique", "ca_content": 37, "mg_content": 0, "reaction_speed": "lente", "description": "Bio - Gratuit, 100% calcium. Action lente mais durable"},
+            {"name": "Calcaire broyé naturel", "type": "basique", "ca_content": 38, "mg_content": 0, "reaction_speed": "moyenne", "description": "Bio - Économique, disponible localement dans carrières"},
+            {"name": "Compost mûr", "type": "basique", "ca_content": 2, "mg_content": 1, "reaction_speed": "lente", "description": "Bio - Améliore structure et tamponne pH. Production locale possible"},
+            {"name": "Fumier de volaille composté", "type": "basique", "ca_content": 4, "mg_content": 1, "reaction_speed": "moyenne", "description": "Bio - Accessible, corrige pH et enrichit le sol"},
+            {"name": "Litière de forêt", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "lente", "description": "Bio - Gratuit, acidifie naturellement. Riche en matière organique"},
+            {"name": "Aiguilles de pin", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "lente", "description": "Bio - Gratuit, acidifie progressivement. Mulch efficace"},
+            {"name": "Tourbe locale", "type": "acide", "ca_content": 0, "mg_content": 0, "reaction_speed": "lente", "description": "Bio - Si disponible localement, acidifie et améliore rétention eau"},
+            {"name": "Marc de café composté", "type": "acide", "ca_content": 0, "mg_content": 1, "reaction_speed": "moyenne", "description": "Bio - Récupération locale, acidifie modérément"},
+            {"name": "Paille de riz fermentée", "type": "basique", "ca_content": 1, "mg_content": 1, "reaction_speed": "moyenne", "description": "Bio - Sous-produit agricole, améliore pH et structure"},
         ]
         
         amendments = [Amendment(id=str(uuid.uuid4()), **amend, is_custom=False) for amend in amendments_data]
