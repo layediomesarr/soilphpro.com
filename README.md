@@ -45,6 +45,12 @@ Application web professionnelle pour agriculteurs et agronomes permettant de cal
 - 21 cultures avec pH optimal
 - Indicateurs de tolérance de pH
 
+### À Propos 📞
+- **Nouveau**: Informations de contact du développeur
+- **Nouveau**: Guide complet des appareils de mesure pour chaque paramètre
+- Liste détaillée avec coûts (gratuit à élevé)
+- Recommandations pour petits paysans et laboratoires
+
 ### Authentification Sécurisée
 - Système JWT (JSON Web Tokens)
 - Inscription et connexion par username/password
