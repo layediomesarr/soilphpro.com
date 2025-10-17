@@ -219,6 +219,16 @@ Spécialement adaptés aux petits paysans - Accessibles et économiques:
 
 Interface adaptative mobile/tablet/desktop avec sidebar responsive.
 
-## 👥 Auteur
+## 👥 Développeur
 
-Créé avec Emergent AI
+**Abdoulaye Diome SARR**  
+Élève Ingénieur Agronome  
+Organisation: DIOSPHERE
+
+**Contact:**
+- Email: layediomesarr@gmail.com
+- Téléphone: (+221) 78 734 56 27 / 78 177 55 34
+- WhatsApp: 78 734 56 27
+- Adresse: ENSA (Thiès) / MBAM FOUNDIOUGNE (Fatick)
+
+Créé avec Emergent AI - Plateforme de développement full-stack
