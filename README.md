@@ -1,0 +1,140 @@
+# SoilpH Pro - Plateforme de Correction du pH du Sol
+
+Application web professionnelle pour agriculteurs et agronomes permettant de calculer et gérer les corrections de pH des sols agricoles.
+
+## 🌱 Fonctionnalités
+
+### Analyse du Sol
+- Saisie des paramètres du sol (pH mesuré, texture, CEC, matière organique)
+- Sélection de la culture ciblée avec pH optimal
+- Prise en compte de la qualité de l'eau d'irrigation
+
+### Calcul Intelligent de Correction
+- Algorithme avancé tenant compte de:
+  - Texture du sol (sableux, limoneux, argileux)
+  - Capacité d'échange cationique (CEC)
+  - Taux de matière organique
+  - Culture ciblée et ses besoins spécifiques
+  - Qualité de l'eau d'irrigation
+- Recommandations d'amendements adaptés
+- Calcul de dosage optimal (kg/ha)
+- Notes d'application détaillées
+- Avertissements et risques potentiels
+
+### Bibliothèque d'Amendements
+- 7 amendements prédéfinis (chaux, dolomite, soufre, etc.)
+- Filtrage par type (basique/acide)
+- Ajout d'amendements personnalisés
+- Informations détaillées (composition Ca/Mg, vitesse de réaction)
+
+### Historique des Corrections
+- Suivi de toutes les corrections appliquées
+- Consultation des dosages et méthodes d'application
+- Notes et observations
+
+### Éditeur de Thème
+- Personnalisation complète de l'interface
+- 6 thèmes prédéfinis
+- Modification des couleurs primaire, secondaire et accent
+- Aperçu en temps réel
+
+### Authentification Sécurisée
+- Système JWT (JSON Web Tokens)
+- Inscription et connexion par username/password
+- Sessions persistantes
+
+## 🛠️ Technologies
+
+### Backend
+- **FastAPI** - Framework Python moderne et rapide
+- **MongoDB** - Base de données NoSQL
+- **Motor** - Driver MongoDB asynchrone
+- **Pydantic** - Validation des données
+- **JWT** - Authentification sécurisée
+- **bcrypt** - Hashage des mots de passe
+
+### Frontend
+- **React** 19.0 - Bibliothèque UI
+- **React Router** - Navigation
+- **TailwindCSS** - Framework CSS
+- **Shadcn UI** - Composants UI modernes
+- **Axios** - Client HTTP
+- **Sonner** - Notifications toast
+- **Lucide React** - Icônes
+
+## 📊 Base de Données
+
+### Collections MongoDB
+- **users** - Informations utilisateur et authentification
+- **soil_analyses** - Historique des analyses de sol
+- **amendments** - Amendements standard et personnalisés
+- **corrections** - Corrections appliquées
+- **crops** - 12 cultures prédéfinies avec pH optimal
+- **theme_settings** - Préférences de thème par utilisateur
+
+## 🚀 URLs
+
+- **Frontend**: https://fieldph-adjust.preview.emergentagent.com
+- **Backend API**: https://fieldph-adjust.preview.emergentagent.com/api
+
+## 📖 API Endpoints
+
+### Authentification
+- `POST /api/auth/register` - Inscription
+- `POST /api/auth/login` - Connexion
+- `GET /api/auth/me` - Utilisateur actuel
+
+### Analyses de Sol
+- `POST /api/soil-analysis` - Créer une analyse
+- `GET /api/soil-analysis` - Liste des analyses
+- `GET /api/soil-analysis/{id}` - Détail d'une analyse
+
+### Calculs
+- `POST /api/calculate-correction` - Calculer correction optimale
+
+### Amendements
+- `GET /api/amendments` - Liste des amendements
+- `POST /api/amendments` - Ajouter amendement personnalisé
+- `DELETE /api/amendments/{id}` - Supprimer amendement
+
+### Cultures
+- `GET /api/crops` - Liste des cultures avec pH optimal
+
+### Corrections
+- `GET /api/corrections` - Historique des corrections
+- `POST /api/corrections` - Sauvegarder une correction
+
+### Thème
+- `GET /api/theme` - Paramètres de thème
+- `PUT /api/theme` - Mettre à jour le thème
+
+## 🎨 Design
+
+### Palette de Couleurs
+- **Bleu Classique** (Défaut): #3B82F6, #1E40AF, #60A5FA
+- **Vert Nature**: #10B981, #059669, #34D399
+- **Violet Moderne**: #8B5CF6, #6D28D9, #A78BFA
+- **Orange Énergique**: #F59E0B, #D97706, #FBBF24
+- **Rouge Passion**: #EF4444, #DC2626, #F87171
+- **Noir Élégant**: #1F2937, #111827, #4B5563
+
+### Typographie
+- **Titres**: Space Grotesk
+- **Corps**: Inter
+
+## 📝 Cultures Disponibles
+
+Blé, Maïs, Orge, Pomme de terre, Tomate, Carotte, Laitue, Soja, Tournesol, Colza, Vigne, Pommier
+
+## 🔬 Amendements Disponibles
+
+**Basiques**: Carbonate de calcium, Dolomite, Chaux vive, Chaux éteinte
+**Acides**: Soufre élémentaire, Sulfate de fer, Sulfate d'aluminium
+
+## 📱 Responsive Design
+
+Interface adaptative mobile/tablet/desktop avec sidebar responsive.
+
+## 👥 Auteur
+
+Créé avec Emergent AI
