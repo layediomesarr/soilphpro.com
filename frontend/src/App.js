@@ -9,6 +9,7 @@ import AmendmentLibrary from "@/pages/AmendmentLibrary";
 import CorrectionHistory from "@/pages/CorrectionHistory";
 import ThemeEditor from "@/pages/ThemeEditor";
 import CropGuide from "@/pages/CropGuide";
+import About from "@/pages/About";
 import { Toaster } from "@/components/ui/sonner";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
