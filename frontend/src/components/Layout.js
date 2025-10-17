@@ -2,7 +2,7 @@ import { useContext } from 'react';
 import { AuthContext } from '@/App';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
-import { Home, FlaskConical, BookOpen, History, Palette, LogOut, Menu } from 'lucide-react';
+import { Home, FlaskConical, BookOpen, History, Palette, LogOut, Menu, Sprout } from 'lucide-react';
 import { useState } from 'react';
 
 const Layout = ({ children }) => {
