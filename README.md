@@ -124,12 +124,52 @@ Application web professionnelle pour agriculteurs et agronomes permettant de cal
 
 ## 📝 Cultures Disponibles
 
-Blé, Maïs, Orge, Pomme de terre, Tomate, Carotte, Laitue, Soja, Tournesol, Colza, Vigne, Pommier
+**Total: 21 cultures** réparties en 6 catégories
+
+### Céréales (5)
+Blé, Maïs, Orge, Mil, Sorgho
+
+### Légumineuses (2)  
+Soja, Arachide
+
+### Oléagineux (2)
+Tournesol, Colza
+
+### Tubercules (1)
+Pomme de terre
+
+### Cultures Maraîchères (9) 🥬
+Tomate, Carotte, Laitue, Gombo, Piment, Oignon, Concombre, Chou pommé, Aubergine
+
+### Fruitiers (2)
+Vigne, Pommier
 
 ## 🔬 Amendements Disponibles
 
+**Total: 17 amendements** (7 conventionnels + 10 bio/agroécologie)
+
+### Amendements Conventionnels
+
 **Basiques**: Carbonate de calcium, Dolomite, Chaux vive, Chaux éteinte
 **Acides**: Soufre élémentaire, Sulfate de fer, Sulfate d'aluminium
+
+### Amendements Bio et Agroécologiques ♻️
+
+Spécialement adaptés aux petits paysans - Accessibles et économiques:
+
+**Basiques (gratuits/économiques)**:
+- Cendres de bois (gratuit, riche en potasse et calcium)
+- Coquilles d'œufs broyées (gratuit, 100% calcium)
+- Calcaire broyé naturel (économique, disponible localement)
+- Compost mûr (production locale possible)
+- Fumier de volaille composté (accessible)
+- Paille de riz fermentée (sous-produit agricole)
+
+**Acides (gratuits/économiques)**:
+- Litière de forêt (gratuit, riche en MO)
+- Aiguilles de pin (gratuit, mulch efficace)
+- Tourbe locale (si disponible)
+- Marc de café composté (récupération locale)
 
 ## 📱 Responsive Design
 
