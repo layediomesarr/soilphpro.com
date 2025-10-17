@@ -22,10 +22,11 @@ Application web professionnelle pour agriculteurs et agronomes permettant de cal
 - Avertissements et risques potentiels
 
 ### Bibliothèque d'Amendements
-- 7 amendements prédéfinis (chaux, dolomite, soufre, etc.)
+- 17 amendements (7 conventionnels + 10 bio/agroécologie)
 - Filtrage par type (basique/acide)
 - Ajout d'amendements personnalisés
 - Informations détaillées (composition Ca/Mg, vitesse de réaction)
+- **Nouveau**: Amendements bio accessibles aux petits paysans
 
 ### Historique des Corrections
 - Suivi de toutes les corrections appliquées
